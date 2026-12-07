@@ -10,8 +10,8 @@ name: Update Scholar citations
 
 on:
   workflow_dispatch:
-  # schedule:
-  #   - cron: '0 0 * * *' # daily, midnight UTC
+  schedule:
+    - cron: '0 0 * * *' # daily, midnight UTC
 
 # actions: write lets the job start deploy.yml itself.
 permissions:
