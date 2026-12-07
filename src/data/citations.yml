@@ -4,7 +4,7 @@
 # data:citations`, or the update-citations workflow). A publication gets a chip
 # when its google_scholar_id in papers.bib matches the part after the colon.
 metadata:
-  last_updated: '2026-11-18'
+  last_updated: '2026-12-07'
 papers:
   i8yIy5MAAAAJ:0EnyYjriUFMC:
     citations: 11
@@ -35,7 +35,7 @@ papers:
     title: Continuous Secure Software Development and Analysis.
     year: '2021'
   i8yIy5MAAAAJ:LkGwnXOMwfcC:
-    citations: 35
+    citations: 38
     title: Recovering trace links between software documentation and code
     year: '2024'
   i8yIy5MAAAAJ:M3ejUd6NZC8C:
@@ -63,7 +63,7 @@ papers:
     title: Trace link recovery for software architecture documentation
     year: '2021'
   i8yIy5MAAAAJ:UebtZRa9Y70C:
-    citations: 53
+    citations: 59
     title: 'Software architecture meets llms: A systematic literature review'
     year: '2025'
   i8yIy5MAAAAJ:W7OEmFMy1HYC:
@@ -115,11 +115,11 @@ papers:
     title: 'GARMA: Generative Architectural Resource Demand Estimation for Microservice Applications'
     year: '2026'
   i8yIy5MAAAAJ:qxL8FJ1GzNcC:
-    citations: 6
+    citations: 7
     title: 'Software architecture meets llms: A systematic literature review (2025)'
     year: Unknown Year
   i8yIy5MAAAAJ:roLk4NBRz8UC:
-    citations: 35
+    citations: 39
     title: Requirements classification for traceability link recovery
     year: '2024'
   i8yIy5MAAAAJ:u-x6o8ySG0sC:
